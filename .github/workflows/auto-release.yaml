@@ -21,7 +21,7 @@ jobs:
         run: mv esphome/secrets.yaml.example esphome/secrets.yaml
 
       - name: Build ESPHome firmware
-        uses: esphome/build-action@v7
+        uses: esphome/build-action@v8.2.0
         id: build
         with:
           yaml-file: esphome/zero-grid.yaml
